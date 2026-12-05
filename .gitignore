@@ -1,0 +1,22 @@
+
+# Environment variables / secrets
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
